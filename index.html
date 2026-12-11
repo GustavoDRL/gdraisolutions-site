@@ -1,74 +1,73 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GDR AI Solutions</title>
-<meta name="description" content="GDR AI Solutions: soluções de inteligência artificial, tratamento de dados e aplicativos.">
-<style>
-:root{--bg:#0b1020;--card:#141a2e;--txt:#e8ecf6;--mut:#9aa4bf;--acc:#5b8cff}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
-a{color:var(--acc);text-decoration:none}
-.wrap{max-width:1000px;margin:0 auto;padding:0 24px}
-header{padding:20px 0;border-bottom:1px solid #1f2742}
-header .wrap{display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:700;font-size:1.2rem;color:var(--txt)}
-nav a{margin-left:20px;color:var(--mut)}
-.hero{padding:96px 0 72px}
-.hero h1{font-size:2.6rem;line-height:1.2;max-width:720px}
-.hero p{color:var(--mut);font-size:1.15rem;max-width:620px;margin-top:16px}
-.btn{display:inline-block;margin-top:28px;background:var(--acc);color:#fff;padding:12px 22px;border-radius:8px;font-weight:600}
-section{padding:56px 0}
-h2{font-size:1.7rem;margin-bottom:24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:var(--card);border:1px solid #1f2742;border-radius:12px;padding:24px}
-.card h3{margin-bottom:8px}
-.card p{color:var(--mut)}
-footer{border-top:1px solid #1f2742;padding:28px 0;color:var(--mut);font-size:.9rem}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>GDR AI Solutions — Inteligência Artificial, Dados e Aplicativos</title>
+  <meta name="description" content="GDR AI Solutions: soluções de inteligência artificial, tratamento de dados, aplicativos Android e web e serviços de hospedagem. Do protótipo à operação.">
+  <meta name="theme-color" content="#0B0F12">
+
+  <link rel="canonical" href="https://www.gdraisolutions.com.br/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.gdraisolutions.com.br/">
+  <meta property="og:site_name" content="GDR AI Solutions">
+  <meta property="og:title" content="GDR AI Solutions — Inteligência Artificial, Dados e Aplicativos">
+  <meta property="og:description" content="Desenvolvemos soluções com IA, pipelines de tratamento de dados, aplicativos Android e web e infraestrutura gerenciada sob medida.">
+  <meta property="og:image" content="https://www.gdraisolutions.com.br/marca/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="GDR AI Solutions — Inteligência Artificial, Dados e Aplicativos">
+  <meta name="twitter:description" content="Desenvolvemos soluções com IA, pipelines de tratamento de dados, aplicativos Android e web e infraestrutura gerenciada sob medida.">
+  <meta name="twitter:image" content="https://www.gdraisolutions.com.br/marca/og-image.png">
+
+  <!-- Ícones oficiais da marca (gerados por branding/gerar-marca.py) -->
+  <link rel="icon" type="image/svg+xml" href="/marca/favicon.svg">
+  <link rel="icon" href="/marca/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
+
+  <!-- Dados estruturados públicos da empresa -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.gdraisolutions.com.br/#organization",
+        "name": "GDR AI Solutions",
+        "legalName": "GDR AI SOLUTIONS LTDA",
+        "taxID": "60.755.777/0001-98",
+        "url": "https://www.gdraisolutions.com.br/",
+        "email": "mailto:contato@gdraisolutions.com.br",
+        "logo": "https://www.gdraisolutions.com.br/marca/simbolo-pleno-escuro.svg",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Santo André",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "description": "GDR AI Solutions: soluções de inteligência artificial, tratamento de dados, aplicativos e serviços de hospedagem."
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.gdraisolutions.com.br/#website",
+        "name": "GDR AI Solutions — Inteligência Artificial, Dados e Aplicativos",
+        "url": "https://www.gdraisolutions.com.br/",
+        "description": "GDR AI Solutions: soluções de inteligência artificial, tratamento de dados, aplicativos Android e web e serviços de hospedagem.",
+        "publisher": { "@id": "https://www.gdraisolutions.com.br/#organization" },
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-<header><div class="wrap">
-<a class="logo" href="/">GDR AI Solutions</a>
-<nav><a href="#servicos">Serviços</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
-</div></header>
-
-<main>
-<div class="hero"><div class="wrap">
-<h1>Inteligência artificial e aplicativos para o seu negócio</h1>
-<p>Desenvolvemos soluções com IA, tratamento de dados e aplicativos que automatizam processos e geram resultados.</p>
-<a class="btn" href="#contato">Fale conosco</a>
-</div></div>
-
-<section id="servicos"><div class="wrap">
-<h2>Serviços</h2>
-<div class="grid">
-<div class="card"><h3>Soluções com IA</h3><p>Assistentes, automações e modelos de IA aplicados ao dia a dia da sua empresa.</p></div>
-<div class="card"><h3>Tratamento de dados</h3><p>Coleta, organização e análise de dados para decisões mais seguras.</p></div>
-<div class="card"><h3>Aplicativos</h3><p>Apps para Android e web, do protótipo à publicação.</p></div>
-<div class="card"><h3>Hospedagem e serviços</h3><p>Provedor de serviços de aplicação e hospedagem na internet.</p></div>
-</div>
-</div></section>
-
-<section id="sobre"><div class="wrap">
-<h2>Sobre</h2>
-<p style="color:var(--mut);max-width:720px">A GDR AI Solutions é uma empresa brasileira, sediada em Santo André (SP), dedicada a criar soluções de inteligência artificial, dados e aplicativos para empresas e pessoas.</p>
-</div></section>
-
-<section id="contato"><div class="wrap">
-<h2>Contato</h2>
-<div class="card" style="max-width:480px">
-<p>E-mail: <a href="mailto:contato@gdraisolutions.com.br">contato@gdraisolutions.com.br</a></p>
-<p>Santo André, SP, Brasil</p>
-</div>
-</div></section>
-</main>
-
-<footer><div class="wrap">
-<span>© 2026 GDR AI SOLUTIONS LTDA · CNPJ 60.755.777/0001-98</span>
-<a href="/privacidade.html">Política de Privacidade</a>
-</div></footer>
+  <div id="app"></div>
+  <script type="module" src="/src/main.ts"></script>
 </body>
 </html>

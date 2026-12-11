@@ -1,0 +1,29 @@
+.DS_Store
+*.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+branding/__pycache__/
+
+# Dependências e artefatos de build
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Relatórios e testes locais
+quality/
+coverage/
+playwright-report/
+test-results/
+
+# Variáveis de ambiente locais
+.env
+.env.*
+!.env.example
+
+# Logs e backups
+*.log
+npm-debug.log*
+*.bak

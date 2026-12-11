@@ -1,0 +1,224 @@
+/* GERADO — NÃO EDITE ESTE ARQUIVO.
+ *
+ * Cópia dos tokens canônicos de branding/tokens.css (paleta Geodo Completo).
+ * Para mudar a paleta, edite branding/tokens.css e sincronize este arquivo.
+ */
+
+/**
+ * BASALT ID — TOKENS CANÔNICOS
+ * Paleta: GEODO COMPLETO  ·  adotada em 2026-09-04
+ *
+ * ─────────────────────────────────────────────────────────────────────────
+ * DE ONDE VÊM AS CORES
+ *
+ * Da Formação Serra Geral — o derrame basáltico da Bacia do Paraná, o maior
+ * derrame continental do mundo, que é a rocha debaixo do Sul e do Sudeste do
+ * Brasil. Os geodos de Ametista do Sul (RS) cristalizam numa sequência física
+ * de fora para dentro, e é essa sequência que organiza a paleta:
+ *
+ *     basalto  →  celadonita  →  ágata  →  quartzo  →  ametista  →  calcita
+ *     a rocha     a borda        as bandas   incolor    o precioso   o cristal
+ *     hospedeira  verde-escura   concêntricas           violeta      tardio
+ *
+ * Os fluidos que abriram esses geodos vieram do Aquífero Guarani, saturados
+ * de sílica. A sequência não é metáfora escolhida: é o que a rocha faz.
+ *
+ * ─────────────────────────────────────────────────────────────────────────
+ * A REGRA QUE MANTÉM O SISTEMA COERENTE
+ *
+ * Cada família mineral tem UM cargo. Cor não se escolhe por gosto no momento
+ * de usar — se escolhe pelo trabalho que ela faz:
+ *
+ *   BASALTO      a matriz: fundo, superfície, borda. Nunca é conteúdo.
+ *   CELADONITA   o limite: a borda que separa algo do resto. Nunca preenche.
+ *   OLIVINA      a marca: ação, confirmação, o que a pessoa pode tocar.
+ *   ÁGATA        os dados: categorias de gráfico, ilustração, e o aviso.
+ *   AMETISTA     o precioso, e é ESCASSO — só o que é raro e irreversível:
+ *                prova criptográfica selada, identidade atestada. Se aparecer
+ *                em mais de um lugar por tela, está sendo usado errado.
+ *   HEMATITA     a oxidação: erro, risco, ação destrutiva.
+ *   SÍLICA       o papel: texto no escuro, fundo no claro.
+ *
+ * A escassez da ametista é regra do sistema, não estilo. Ela também é a única
+ * cor da paleta vizinha da de um concorrente direto (o violeta da Serasa
+ * Experian), e é a raridade de uso que a mantém distinta.
+ *
+ * ─────────────────────────────────────────────────────────────────────────
+ * CONTRASTE
+ *
+ * Piso do projeto: 4.5:1 em texto normal (`.claude/Boas-praticas/design-system`).
+ * Todo par texto/fundo abaixo passa em WCAG 2.1 AA. A correção mais importante
+ * desta paleta: o botão primário deixou de ser fundo escuro com texto claro
+ * (3.71:1, reprovava) e passou a ser fundo claro com tinta de basalto (8.11:1).
+ *
+ * Estudo completo das 10 direções avaliadas, com medições e fontes:
+ *   references/paleta-cores/ESTUDO-2026-09-04-dez-basaltos.md
+ * Registro do que foi substituído nas telas:
+ *   migracao/2026-09-04-migracao-app.md
+ */
+
+:root {
+  /* ========================================================================
+     1. PRIMITIVAS MINERAIS
+        Valores crus. Nenhum componente deve consumir estes diretamente —
+        use os tokens semânticos da seção 4 em diante.
+     ======================================================================== */
+
+  /* BASALTO — a matriz da rocha. Oito degraus de profundidade. */
+  --raw-basalt-950: #070A0C;   /* o que fica atrás do aparelho */
+  --raw-basalt-900: #0B0F12;   /* canvas da tela */
+  --raw-basalt-850: #101519;   /* campo de entrada */
+  --raw-basalt-800: #151D26;   /* superfície, faixa de nota */
+  --raw-basalt-700: #1E2833;   /* superfície elevada */
+  --raw-basalt-600: #26313D;   /* borda padrão, divisória */
+  --raw-basalt-500: #36434F;   /* borda de controle */
+  --raw-basalt-400: #4C5C6B;   /* tracejado, marcador de vazio */
+
+  /* CELADONITA — a borda verde-escura do geodo. O limite mineral. */
+  --raw-celadon-900: #16241E;
+  --raw-celadon-700: #2A4438;
+  --raw-celadon-500: #4C7A66;
+  --raw-celadon-tint: rgba(76, 122, 102, 0.14);
+
+  /* OLIVINA — o cristal de peridoto no magma. A marca. */
+  --raw-olivine-800: #1F3826;
+  --raw-olivine-700: #2F5A3E;   /* preenchimento no tema claro */
+  --raw-olivine-600: #4A7C59;
+  --raw-olivine-500: #5E996F;   /* foco, hover */
+  --raw-olivine-400: #7CB58D;   /* preenchimento no tema escuro */
+  --raw-olivine-300: #9ACBA8;   /* texto, ícone, link */
+  --raw-olivine-200: #C7E3D0;   /* trilho ligado */
+  --raw-olivine-tint: rgba(124, 181, 141, 0.14);
+
+  /* ÁGATA — as bandas concêntricas. Dados e aviso. */
+  --raw-agate-blue-600:  #3F6485;
+  --raw-agate-blue-500:  #5B84A6;
+  --raw-agate-blue-400:  #7FA6C4;
+  --raw-agate-grey-500:  #8496A3;
+  --raw-agate-honey-900: #1E1A10;   /* fundo de aviso */
+  --raw-agate-honey-700: #3D3527;   /* borda de aviso */
+  --raw-agate-honey-400: #C2A277;   /* texto de aviso */
+  --raw-agate-milk-300:  #D8D2C4;
+
+  /* AMETISTA — o centro do geodo. Escassa por regra. */
+  --raw-amethyst-900: #241C38;
+  --raw-amethyst-700: #4B3A72;   /* no tema claro */
+  --raw-amethyst-500: #7C6BA8;
+  --raw-amethyst-400: #A594C9;   /* no tema escuro */
+  --raw-amethyst-300: #C4B8E0;
+  --raw-amethyst-tint: rgba(165, 148, 201, 0.11);
+
+  /* HEMATITA — o óxido de ferro. A oxidação, o erro. */
+  --raw-hematite-900: #2A100C;   /* fundo de perigo */
+  --raw-hematite-700: #7A2E22;   /* no tema claro */
+  --raw-hematite-600: #A84232;   /* borda e preenchimento destrutivo */
+  --raw-hematite-500: #BD4F3E;
+  --raw-hematite-400: #D98771;   /* texto de perigo no escuro */
+  --raw-hematite-tint: rgba(168, 66, 50, 0.14);
+
+  /* SÍLICA E CALCITA — o papel, a cinza vulcânica purificada. */
+  --raw-silica-50:  #FAF9F5;
+  --raw-silica-100: #F4F2EC;   /* texto principal no escuro */
+  --raw-silica-200: #EAE6DB;
+  --raw-silica-300: #DDD8CA;
+  --raw-silica-500: #8E98A4;   /* texto secundário no escuro */
+  --raw-silica-600: #72808C;   /* texto terciário no escuro */
+
+  /* ========================================================================
+     2. TIPOGRAFIA
+     ======================================================================== */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'IBM Plex Mono', SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-size-display: 44px;
+  --font-size-h1:      36px;
+  --font-size-h2:      30px;
+  --font-size-h3:      22px;
+  --font-size-h4:      18px;
+  --font-size-body:    16px;
+  --font-size-body-sm: 14px;
+  --font-size-caption: 12px;
+  --font-size-code:    13px;
+
+  /* ========================================================================
+     3. ESPAÇAMENTO E GEOMETRIA
+     ======================================================================== */
+  --space-1: 4px;   --space-2: 8px;   --space-3: 12px;  --space-4: 16px;
+  --space-5: 20px;  --space-6: 24px;  --space-8: 32px;  --space-10: 40px;
+  --space-12: 48px; --space-16: 64px;
+
+  --radius-xs: 3px;  --radius-sm: 6px;  --radius-md: 10px;
+  --radius-lg: 14px; --radius-xl: 20px; --radius-pill: 9999px;
+
+  --ease-stone: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast:   150ms var(--ease-stone);
+  --transition-normal: 250ms var(--ease-stone);
+  --transition-slow:   400ms var(--ease-stone);
+}
+
+/* ==========================================================================
+   4. SEMÂNTICA — TEMA ESCURO (padrão do produto)
+   O contraste medido de cada par de texto está anotado ao lado.
+   ========================================================================== */
+:root {
+  /* superfícies */
+  --bg-sunken:   var(--raw-basalt-950);
+  --bg-canvas:   var(--raw-basalt-900);
+  --bg-field:    var(--raw-basalt-850);
+  --bg-surface:  var(--raw-basalt-800);
+  --bg-elevated: var(--raw-basalt-700);
+
+  /* bordas */
+  --border-default: var(--raw-basalt-600);
+  --border-strong:  var(--raw-basalt-500);
+  --border-dashed:  var(--raw-basalt-400);
+  --border-edge:    var(--raw-celadon-500);   /* o limite mineral: selo, cápsula */
+
+  /* texto */
+  --text-primary:   var(--raw-silica-100);    /* 17.19:1 */
+  --text-secondary: var(--raw-silica-500);    /*  6.58:1 */
+  --text-tertiary:  var(--raw-silica-600);    /*  4.75:1 */
+
+  /* marca — ação: fundo claro, tinta de basalto. É essa inversão que faz
+     o botão passar em AA; não troque a tinta por sílica. */
+  --brand-fill:       var(--raw-olivine-400);
+  --brand-fill-ink:   var(--raw-basalt-900);  /*  8.11:1 */
+  --brand-fill-hover: var(--raw-olivine-300);
+  --brand-on-bg:      var(--raw-olivine-300); /* 10.52:1 — texto, ícone, link */
+  --brand-focus:      var(--raw-olivine-500);
+  --brand-track:      var(--raw-olivine-200); /* trilho de interruptor ligado */
+  --brand-tint:       var(--raw-olivine-tint);
+
+  /* o precioso — ESCASSO: prova selada, identidade atestada */
+  --precious:      var(--raw-amethyst-400);   /*  7.04:1 */
+  --precious-tint: var(--raw-amethyst-tint);
+
+  /* estados */
+  --state-ok:            var(--raw-olivine-300);
+  --state-warn:          var(--raw-agate-honey-400);  /* 7.21:1 sobre o fundo */
+  --state-warn-bg:       var(--raw-agate-honey-900);
+  --state-warn-border:   var(--raw-agate-honey-700);
+  --state-danger:        var(--raw-hematite-400);     /* 7.01:1 */
+  --state-danger-bg:     var(--raw-hematite-900);
+  --state-danger-border: var(--raw-hematite-600);
+  --state-danger-fill:     var(--raw-hematite-600);
+  --state-danger-fill-ink: var(--raw-silica-100);     /*  5.37:1 */
+
+  /* dados — as bandas de ágata, na ordem em que devem ser gastas */
+  --data-1: var(--raw-agate-blue-400);   /* 7.47:1 */
+  --data-2: var(--raw-olivine-400);      /* 8.11:1 */
+  --data-3: var(--raw-agate-honey-400);  /* 8.00:1 */
+  --data-4: var(--raw-amethyst-400);     /* 7.04:1 */
+  --data-5: var(--raw-agate-grey-500);   /* 6.30:1 */
+
+  --brand-paper: var(--raw-silica-100);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.6);
+  --scrim:     rgba(7, 10, 12, 0.62);
+}
+
+/* Basalt ID is intentionally dark-only in this release. A second theme is not
+   advertised until components, illustrations and brand assets can switch as
+   one tested system. */

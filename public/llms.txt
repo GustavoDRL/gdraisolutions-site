@@ -1,0 +1,6 @@
+# GDR AI Solutions
+
+> Soluções sob medida com inteligência artificial, tratamento de dados, aplicativos Android e web e serviços de hospedagem. Empresa brasileira sediada em Santo André (SP) — CNPJ 60.755.777/0001-98.
+
+- [GDR AI Solutions](https://www.gdraisolutions.com.br/): página institucional — serviços de IA aplicada, engenharia de dados, aplicativos, infraestrutura e laboratório de P&D (Basalt ID).
+- [Política de Privacidade](https://www.gdraisolutions.com.br/privacidade.html): política de tratamento de dados pessoais em conformidade com a LGPD (Lei nº 13.709/2018).

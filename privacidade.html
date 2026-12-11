@@ -1,55 +1,243 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de Privacidade | GDR AI Solutions</title>
-<style>
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#0b1020;color:#e8ecf6;line-height:1.7;margin:0}
-.wrap{max-width:800px;margin:0 auto;padding:48px 24px}
-a{color:#5b8cff}
-h1{font-size:2rem;margin-bottom:8px}
-h2{font-size:1.25rem;margin-top:32px}
-p,li{color:#c4cbe0}
-.mut{color:#9aa4bf;font-size:.9rem}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Política de Privacidade | GDR AI Solutions</title>
+  <meta name="description" content="Política de Privacidade da GDR AI SOLUTIONS LTDA (CNPJ 60.755.777/0001-98), em conformidade com a LGPD (Lei nº 13.709/2018).">
+  <meta name="theme-color" content="#0B0F12">
+  <link rel="canonical" href="https://www.gdraisolutions.com.br/privacidade.html">
+  <link rel="icon" type="image/svg+xml" href="/marca/favicon.svg">
+  <link rel="icon" href="/marca/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/marca/apple-touch-icon.png">
+  <style>
+    .priv-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: radial-gradient(circle at 50% 0%, var(--bg-surface) 0%, var(--bg-canvas) 62%);
+    }
+
+    .priv-header {
+      border-bottom: 1px solid var(--border-default);
+      background: rgba(11, 15, 18, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .priv-header-inner {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 14px var(--space-6);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-4);
+    }
+
+    .priv-brand {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+    }
+
+    .priv-brand img {
+      height: 40px;
+      width: auto;
+    }
+
+    .priv-back-link {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-md);
+      border: 1px solid var(--border-strong);
+      background: var(--bg-surface);
+      color: var(--brand-on-bg);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .priv-back-link:hover {
+      border-color: var(--brand-on-bg);
+      background: var(--bg-elevated);
+    }
+
+    .priv-main {
+      flex: 1;
+      padding: var(--space-12) var(--space-6);
+    }
+
+    .priv-card {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: var(--space-10);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .priv-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-2);
+      margin-bottom: var(--space-4);
+    }
+
+    .priv-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 10px;
+      border-radius: var(--radius-pill);
+      border: 1px solid var(--border-edge);
+      background: var(--brand-tint);
+      color: var(--brand-on-bg);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.08em;
+    }
+
+    .priv-card h1 {
+      font-size: clamp(28px, 4vw, 38px);
+      margin-bottom: var(--space-2);
+    }
+
+    .priv-meta {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: var(--space-6);
+      padding-bottom: var(--space-6);
+      border-bottom: 1px solid var(--border-default);
+    }
+
+    .priv-card h2 {
+      font-size: 20px;
+      margin-top: var(--space-8);
+      margin-bottom: var(--space-3);
+      color: var(--text-primary);
+    }
+
+    .priv-card p,
+    .priv-card li {
+      color: var(--text-primary);
+      line-height: 1.7;
+      margin-bottom: var(--space-3);
+    }
+
+    .priv-card ul {
+      padding-left: var(--space-6);
+      margin-bottom: var(--space-4);
+    }
+
+    .priv-card a {
+      color: var(--brand-on-bg);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .priv-footer {
+      border-top: 1px solid var(--border-default);
+      background: var(--bg-sunken);
+      padding: var(--space-6);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      font-size: 12px;
+    }
+
+    .priv-footer-inner {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: var(--space-3);
+    }
+
+    .priv-footer a {
+      color: var(--brand-on-bg);
+    }
+
+    @media (max-width: 640px) {
+      .priv-header-inner {
+        padding: 12px var(--space-4);
+      }
+      .priv-main {
+        padding: var(--space-6) var(--space-4);
+      }
+      .priv-card {
+        padding: var(--space-6);
+      }
+    }
+  </style>
 </head>
-<body>
-<div class="wrap">
-<p><a href="/">← GDR AI Solutions</a></p>
-<h1>Política de Privacidade</h1>
-<p class="mut">Última atualização: 11 de dezembro de 2026</p>
+<body class="priv-page">
+  <header class="priv-header">
+    <div class="priv-header-inner">
+      <a class="priv-brand" href="/" aria-label="GDR AI Solutions — voltar ao início">
+        <img src="/marca/lockup-horizontal-escuro.svg" alt="GDR AI Solutions" height="40">
+      </a>
+      <a class="priv-back-link" href="/">← VOLTAR PARA O SITE</a>
+    </div>
+  </header>
 
-<p>Esta política explica como a GDR AI SOLUTIONS LTDA (CNPJ 60.755.777/0001-98), com sede em Santo André (SP), trata os dados pessoais de quem usa este site e os aplicativos publicados pela empresa, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+  <main class="priv-main">
+    <article class="priv-card">
+      <div class="priv-badges">
+        <span class="priv-badge">LGPD · LEI Nº 13.709/2018</span>
+        <span class="priv-badge">CNPJ 60.755.777/0001-98</span>
+      </div>
 
-<h2>1. Dados que coletamos</h2>
-<ul>
-<li>Dados que você nos envia, como nome e e-mail ao entrar em contato.</li>
-<li>Dados de uso dos aplicativos, quando necessários para o funcionamento (por exemplo, informações do dispositivo e registros de erro).</li>
-</ul>
-<p>Cada aplicativo informa, em sua página na Google Play, quais dados utiliza.</p>
+      <h1>Política de Privacidade</h1>
+      <p class="priv-meta">Última atualização: 11 de dezembro de 2026</p>
 
-<h2>2. Como usamos os dados</h2>
-<ul>
-<li>Para prestar e melhorar nossos serviços e aplicativos.</li>
-<li>Para responder a contatos e solicitações.</li>
-<li>Para cumprir obrigações legais.</li>
-</ul>
+      <p>Esta política explica como a GDR AI SOLUTIONS LTDA (CNPJ 60.755.777/0001-98), com sede em Santo André (SP), trata os dados pessoais de quem usa este site e os aplicativos publicados pela empresa, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
 
-<h2>3. Compartilhamento</h2>
-<p>Não vendemos dados pessoais. Podemos compartilhar dados com prestadores de serviço necessários ao funcionamento dos aplicativos (como hospedagem e análise de falhas) e com autoridades, quando exigido por lei.</p>
+      <h2>1. Dados que coletamos</h2>
+      <ul>
+        <li>Dados que você nos envia, como nome e e-mail ao entrar em contato.</li>
+        <li>Dados de uso dos aplicativos, quando necessários para o funcionamento (por exemplo, informações do dispositivo e registros de erro).</li>
+      </ul>
+      <p>Cada aplicativo informa, em sua página na Google Play, quais dados utiliza.</p>
 
-<h2>4. Armazenamento e segurança</h2>
-<p>Os dados são guardados pelo tempo necessário às finalidades acima e protegidos por medidas técnicas e administrativas adequadas.</p>
+      <h2>2. Como usamos os dados</h2>
+      <ul>
+        <li>Para prestar e melhorar nossos serviços e aplicativos.</li>
+        <li>Para responder a contatos e solicitações.</li>
+        <li>Para cumprir obrigações legais.</li>
+      </ul>
 
-<h2>5. Seus direitos</h2>
-<p>Você pode pedir acesso, correção, exclusão ou portabilidade dos seus dados, e revogar consentimentos, escrevendo para o e-mail abaixo.</p>
+      <h2>3. Compartilhamento</h2>
+      <p>Não vendemos dados pessoais. Podemos compartilhar dados com prestadores de serviço necessários ao funcionamento dos aplicativos (como hospedagem e análise de falhas) e com autoridades, quando exigido por lei.</p>
 
-<h2>6. Contato</h2>
-<p>Encarregado de dados: Gustavo Del Rio Lima — <a href="mailto:contato@gdraisolutions.com.br">contato@gdraisolutions.com.br</a></p>
+      <h2>4. Armazenamento e segurança</h2>
+      <p>Os dados são guardados pelo tempo necessário às finalidades acima e protegidos por medidas técnicas e administrativas adequadas.</p>
 
-<h2>7. Alterações</h2>
-<p>Esta política pode ser atualizada. A data no topo indica a versão em vigor.</p>
-</div>
+      <h2>5. Seus direitos</h2>
+      <p>Você pode pedir acesso, correção, exclusão ou portabilidade dos seus dados, e revogar consentimentos, escrevendo para o e-mail abaixo.</p>
+
+      <h2>6. Contato</h2>
+      <p>Encarregado de dados: Gustavo Del Rio Lima — <a href="mailto:contato@gdraisolutions.com.br">contato@gdraisolutions.com.br</a></p>
+
+      <h2>7. Alterações</h2>
+      <p>Esta política pode ser atualizada. A data no topo indica a versão em vigor.</p>
+    </article>
+  </main>
+
+  <footer class="priv-footer">
+    <div class="priv-footer-inner">
+      <span>© 2026 GDR AI SOLUTIONS LTDA · CNPJ 60.755.777/0001-98</span>
+      <a href="/">gdraisolutions.com.br</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/privacidade.ts"></script>
 </body>
 </html>
